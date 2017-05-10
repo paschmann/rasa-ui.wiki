@@ -96,11 +96,7 @@ Step 1. Install the dependencies
 
 ```npm install```
 
-Step 2. Create necessary SQL objects
+Step 2. Update your package.json file to include the IP Addresses of your postgrest and rasa servers.
+Step 3. Update your web/src/app.js file to include the IP Addresses of your local middleware server and postgrest server
 
-```sql ```
-
-Step 3. Update your package.json file to include the IP Addresses of your postgrest and rasa servers.
-Step 4. Update your web/src/app.js file to include the IP Addresses of your local middleware server and postgrest server
-
-Step 5. run ```npm start```
+Step 4. run ```npm start```
