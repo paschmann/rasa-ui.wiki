@@ -4,22 +4,73 @@ This guide is a installation guide for Ubuntu 16.04
 
 Open terminal and run the following commands:
 
-```sudo apt-get update```
+```sudo su```
+
+```apt-get update```
 
 **PostgreSQL Install**
 
 [PostgreSQL](https://www.postgresql.org/) - Used for storing training data (entities, intents, synonyms, etc.)
 
-```sudo apt-get install postgresql postgresql-contrib```
+```apt-get install postgresql postgresql-contrib```
 
-You will need to create a new user:
+Switch to the postgres user
 
-```createuser --interactive```
+```exit```
+
+```sudo -i -u postgres```
+
+```psql```
+
+```postgres=# create database rasaui```
+
+```postgres=# ALTER USER postgres PASSWORD 'xxxxxxxxxx';```
+
+```postgres=# \q```
+
+Download the Schema and create the objects
+
+``` wget https://raw.githubusercontent.com/paschmann/rasa-ui/master/resources/dbcreate.sql```
+
+```psql```
+
+```postgres=# \c rasaui```
+
+```rasaui=# \i /app/postgrest/dbcreate.sql```
 
 [Postgrest](https://postgrest.com) - Provides a RESTful API for PostgreSQL db
 
 [Follow this guide](https://postgrest.com/en/v0.4/install.html)
 
+or ...
+
+```sudo su```
+
+```cd /```
+
+```mkdir app```
+
+```cd app```
+
+```mkdir postgrest```
+
+```cd postgrest```
+
+```wget https://github.com/begriffs/postgrest/releases/download/v0.4.1.0/postgrest-0.4.1.0-ubuntu.tar.xz```
+
+```tar xf postgrest-0.4.1.0-ubuntu.tar.xz```
+
+```./postgrest --help``` To check install
+
+```rm postgrest-0.4.1.0-ubuntu.tar.xz```
+
+You will need to create a configuration file for postgres, to tell it which server and schema to use, along with the user.
+
+Once you have, you can run the server:
+
+```./postgrest postgrest.conf```
+
+You should see "Listening on port xxxx"
 
 [Node.js/npm](https://nodejs.org/en/) - Serves Rasa UI and acts as a middleware server for logging (to the PostgreSQL DB)
 
@@ -37,6 +88,8 @@ Please ensure prerequisites are fulfilled
 Clone/download the Rasa UI repository
 
 ```
+cd /app
+
 git clone https://github.com/paschmann/rasaui.git
 ```
 Step 1. Install the dependencies 
