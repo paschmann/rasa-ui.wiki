@@ -5,7 +5,8 @@ This guide is a installation guide for Ubuntu 16.04
 Open terminal and run the following commands:
 
 ```bash
-sudo su```
+sudo su
+```
 
 ```apt-get update```
 
