@@ -1,6 +1,6 @@
 This guide is a installation guide for Ubuntu 16.04
 
-** Initial Steps**
+**Initial Steps**
 
 Open terminal and run the following commands:
 
