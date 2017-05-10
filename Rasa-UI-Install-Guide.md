@@ -8,37 +8,61 @@ Open terminal and run the following commands:
 sudo su
 ```
 
-```apt-get update```
+```bash
+apt-get update
+```
 
 **PostgreSQL Install**
 
 [PostgreSQL](https://www.postgresql.org/) - Used for storing training data (entities, intents, synonyms, etc.)
 
-```apt-get install postgresql postgresql-contrib```
+```bash
+apt-get install postgresql postgresql-contrib
+```
 
 Switch to the postgres user
 
-```exit```
+```bash
+exit
+```
 
-```sudo -i -u postgres```
+```bash
+sudo -i -u postgres
+```
 
-```psql```
+```bash
+psql
+```
 
-```postgres=# create database rasaui```
+```bash
+postgres=# create database rasaui
+```
 
-```postgres=# ALTER USER postgres PASSWORD 'xxxxxxxxxx';```
+```bash
+postgres=# ALTER USER postgres PASSWORD 'xxxxxxxxxx';
+```
 
-```postgres=# \q```
+```bash
+postgres=# \q
+```
 
 Download the Schema and create the objects
 
-``` wget https://raw.githubusercontent.com/paschmann/rasa-ui/master/resources/dbcreate.sql```
+```bash
+wget https://raw.githubusercontent.com/paschmann/rasa-ui/master/resources/dbcreate.sql
+```
 
-```psql```
+```bash
+psql
+```
 
-```postgres=# \c rasaui```
+```bash
+postgres=# \c rasaui
+```
 
-```rasaui=# \i /app/postgrest/dbcreate.sql```
+```bash
+rasaui=# \i /app/postgrest/dbcreate.sql
+```
 
 [Postgrest](https://postgrest.com) - Provides a RESTful API for PostgreSQL db
 
@@ -46,31 +70,53 @@ Download the Schema and create the objects
 
 or ...
 
-```sudo su```
+```bash
+sudo su
+```
 
-```cd /```
+```bash
+cd /
+```
 
-```mkdir app```
+```bash
+mkdir app
+```
 
-```cd app```
+```bash
+cd app
+```
 
-```mkdir postgrest```
+```bash
+mkdir postgrest
+```
 
-```cd postgrest```
+```bash
+cd postgrest
+```
 
-```wget https://github.com/begriffs/postgrest/releases/download/v0.4.1.0/postgrest-0.4.1.0-ubuntu.tar.xz```
+```bash
+wget https://github.com/begriffs/postgrest/releases/download/v0.4.1.0/postgrest-0.4.1.0-ubuntu.tar.xz
+```
 
-```tar xf postgrest-0.4.1.0-ubuntu.tar.xz```
+```bash
+tar xf postgrest-0.4.1.0-ubuntu.tar.xz
+```
 
-```./postgrest --help``` To check install
+```bash
+./postgrest --help
+``` To check install
 
-```rm postgrest-0.4.1.0-ubuntu.tar.xz```
+```bash
+rm postgrest-0.4.1.0-ubuntu.tar.xz
+```
 
 You will need to create a configuration file for postgres, to tell it which server and schema to use, along with the user.
 
 Once you have, you can run the server:
 
-```./postgrest postgrest.conf```
+```bash
+./postgrest postgrest.conf
+```
 
 You should see "Listening on port xxxx"
 
@@ -89,16 +135,21 @@ Please ensure prerequisites are fulfilled
 
 Clone/download the Rasa UI repository
 
-```
+```bash
 cd /app
 
 git clone https://github.com/paschmann/rasaui.git
 ```
 Step 1. Install the dependencies 
 
-```npm install```
+```bash
+npm install
+```
 
 Step 2. Update your package.json file to include the IP Addresses of your postgrest and rasa servers.
 Step 3. Update your web/src/app.js file to include the IP Addresses of your local middleware server and postgrest server
 
-Step 4. run ```npm start```
+Step 4. Run HTTP server and middleware
+```bash
+npm start
+```
