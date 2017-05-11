@@ -147,6 +147,7 @@ npm install
 ```
 
 Step 2. Update your package.json file to include the IP Addresses of your postgrest and rasa servers.
+
 Step 3. Update your web/src/app.js file to include the IP Addresses of your local middleware server and postgrest server
 
 Step 4. Run HTTP server and middleware
