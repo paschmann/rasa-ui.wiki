@@ -64,61 +64,7 @@ postgres=# \c rasaui
 rasaui=# \i /app/postgrest/dbcreate.sql
 ```
 
-[Postgrest](https://postgrest.com) - Provides a RESTful API for PostgreSQL db
-
-[Follow this guide](https://postgrest.com/en/v0.4/install.html)
-
-or ...
-
-```bash
-sudo su
-```
-
-```bash
-cd /
-```
-
-```bash
-mkdir app
-```
-
-```bash
-cd app
-```
-
-```bash
-mkdir postgrest
-```
-
-```bash
-cd postgrest
-```
-
-```bash
-wget https://github.com/begriffs/postgrest/releases/download/v0.4.1.0/postgrest-0.4.1.0-ubuntu.tar.xz
-```
-
-```bash
-tar xf postgrest-0.4.1.0-ubuntu.tar.xz
-```
-
-```bash
-./postgrest --help
-``` To check install
-
-```bash
-rm postgrest-0.4.1.0-ubuntu.tar.xz
-```
-
-You will need to create a configuration file for postgres, to tell it which server and schema to use, along with the user.
-
-Once you have, you can run the server:
-
-```bash
-./postgrest postgrest.conf
-```
-
-You should see "Listening on port xxxx"
+Note that Postgrest is no longer needed
 
 [Node.js/npm](https://nodejs.org/en/) - Serves Rasa UI and acts as a middleware server for logging (to the PostgreSQL DB)
 
@@ -126,7 +72,6 @@ You should see "Listening on port xxxx"
 
 - Check your RASA NLU is up and running correctly ```e.g. curl -X GET http://localhost:5000/status```
 - Check that PostgreSQL is running ```e.g. sudo service --status-all | grep postgres```
-- Check that Postgrest is running, and the RASA UI schema is created ```e.g. curl -X GET http://localhost:4000/settings```
 - Check nodejs is installed ```e.g. node -v```
 
 ### Installing
@@ -146,9 +91,9 @@ Step 1. Install the dependencies
 npm install
 ```
 
-Step 2. Update your package.json file to include the IP Addresses of your postgrest and rasa servers.
+Step 2. Update your package.json file to include the IP Addresses the rasa server.
 
-Step 3. Update your web/src/app.js file to include the IP Addresses of your local middleware server and postgrest server
+Step 3. Update your web/src/app.js file to include the IP Addresses of your local middleware server
 
 Step 4. Run HTTP server and middleware
 ```bash
