@@ -64,6 +64,10 @@ postgres=# \c rasaui
 rasaui=# \i dbcreate.sql
 ```
 
+```bash
+rasaui=# \q
+```
+
 [Node.js/npm](https://nodejs.org/en/) - Serves Rasa UI and acts as a middleware server for logging (to the PostgreSQL DB)
 
 ### Pre-install check
