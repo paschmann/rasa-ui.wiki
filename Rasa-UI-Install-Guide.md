@@ -61,10 +61,8 @@ postgres=# \c rasaui
 ```
 
 ```bash
-rasaui=# \i /app/postgrest/dbcreate.sql
+rasaui=# \i dbcreate.sql
 ```
-
-Note that Postgrest is no longer needed
 
 [Node.js/npm](https://nodejs.org/en/) - Serves Rasa UI and acts as a middleware server for logging (to the PostgreSQL DB)
 
