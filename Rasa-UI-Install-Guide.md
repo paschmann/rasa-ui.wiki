@@ -87,7 +87,7 @@ npm install
 
 Step 2. Update your package.json file to include the IP Addresses of your rasa server and the connection string of your postgres instance.
 
-Step 3. Update your web/src/app.js file to include the IP Addresses of your local middleware server (no need to change this if they are running on the same instance)
+Step 3. Optional: Update your web/src/app.js file to include the IP Addresses of your local middleware server (no need to change this if the front end and middleware server are running on the same instance)
 
 Step 4. Run HTTP server and middleware
 ```bash
