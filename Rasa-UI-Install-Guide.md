@@ -30,22 +30,6 @@ exit
 sudo -i -u postgres
 ```
 
-```bash
-psql
-```
-
-```bash
-postgres=# create database rasaui
-```
-
-```bash
-postgres=# ALTER USER postgres PASSWORD 'xxxxxxxxxx';
-```
-
-```bash
-postgres=# \q
-```
-
 Download the Schema and create the objects
 
 ```bash
@@ -54,6 +38,14 @@ wget https://raw.githubusercontent.com/paschmann/rasa-ui/master/resources/dbcrea
 
 ```bash
 psql
+```
+
+```bash
+postgres=# create database rasaui;
+```
+
+```bash
+postgres=# ALTER USER postgres PASSWORD 'xxxxxxxxxx';
 ```
 
 ```bash
