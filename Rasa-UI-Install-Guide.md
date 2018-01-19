@@ -75,14 +75,15 @@ Please ensure prerequisites are fulfilled
 Clone/download the Rasa UI repository
 
 ```bash
-cd /app
-
 git clone https://github.com/paschmann/rasaui.git
 ```
 Step 1. Install the dependencies 
 
 ```bash
-npm install
+cd rasaui
+rasaui > npm install
+cd web/src
+rasaui > web > src > npm install
 ```
 
 Step 2. Update your package.json file to include the IP Addresses of your rasa server and the connection string of your postgres instance.
@@ -91,5 +92,5 @@ Step 3. Optional: Update your web/src/app.js file to include the IP Addresses of
 
 Step 4. Run HTTP server and middleware
 ```bash
-npm start
+rasaui > npm start
 ```
