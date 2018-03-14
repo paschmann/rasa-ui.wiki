@@ -82,8 +82,6 @@ Step 1. Install the dependencies
 ```bash
 cd rasaui
 rasaui > npm install
-cd web/src
-rasaui > web > src > npm install
 ```
 
 Step 2. Update your package.json file to include the IP Addresses of your rasa server and the connection string of your postgres instance.
