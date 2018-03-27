@@ -15,9 +15,7 @@ var request = require("request");
 var options = { method: 'POST',
   url: 'http://localhost:5001/api/v2/rasa/parse',
   headers: 
-   { 'Postman-Token': 'fc7b3022-70c4-bdf8-5eff-425c0d7b55b1',
-     'Cache-Control': 'no-cache',
-     Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1MjA0Nzk3NjJ9.nSCzx1V-bS_S77G8uICZgFJub_5q4sukByiq6f_sgY4',
+   { Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1MjA0Nzk3NjJ9.nSCzx1V-bS_S77G8uICZgFJub_5q4sukByiq6f_sgY4',
      'Content-Type': 'application/json' },
   body: 
    { q: 'resturants in new york',
