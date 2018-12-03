@@ -12,7 +12,7 @@ sudo su
 apt-get update
 ```
 
-**PostgreSQL Install**
+## **PostgreSQL Install**
 
 [PostgreSQL](https://www.postgresql.org/) - Used for storing training data (entities, intents, synonyms, etc.)
 
@@ -59,6 +59,8 @@ rasaui=# \i dbcreate.sql
 ```bash
 rasaui=# \q
 ```
+
+## Rasa UI Install
 
 [Node.js/npm](https://nodejs.org/en/) - Serves Rasa UI and acts as a middleware server for logging (to the PostgreSQL DB)
 
